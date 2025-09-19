@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #ddd;
+}
+
+#container {
+    width: 75%;
+    background: white;
+    min-height: 100vh;
+    margin: 0 auto;
+    border-left: 20px groove red;
+    border-right: 20px groove red;
+    padding: 32px 24px;
+    overflow-x: hidden;
+}
+
+#title {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+#form-card {
+    width: 100%;
+    box-shadow: 0 0 10px 0 #ddd;
+    border: 1px solid #f5f5f5;
+    border-radius: 16px;
+    margin: 24px 0;
+    padding: 24px;
+}
+
+#marksheet-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+#horizontal {
+    display: flex;
+    gap: 24px;
+}
+
+#form-group {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 6px;
+}
+
+#marksheet-form input, #choose-gender {
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    padding: 14px;
+    flex-grow: 1;
+}
+
+#marksheet-form label {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#add-subjects {
+    border: none;
+    background: dodgerblue;
+    color: white;
+    width: fit-content;
+    padding: 16px 24px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+table {
+    margin-top: 32px;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+#generate {
+    border: none;
+    background: deeppink;
+    color: white;
+    width: fit-content;
+    padding: 16px 24px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: auto;
+    cursor: pointer;
+}
+
+#dynamic-area {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+#copyright{
+    text-align: center;
+    margin-top: 24px;
+    font-size: 24px;
+}
+
+#warning{
+    display: block;
+    text-align: center;
+}
+.delete-button{
+    border: none;
+    background: deeppink;
+    color: white;
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    cursor: pointer;
+}
